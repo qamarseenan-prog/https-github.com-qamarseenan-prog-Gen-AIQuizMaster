@@ -1,0 +1,5 @@
+{
+  "name": "GenAI Quiz Master",
+  "description": "A dynamic, AI-powered quiz game that generates infinite multiple-choice questions on any topic you choose.",
+  "requestFramePermissions": []
+}
